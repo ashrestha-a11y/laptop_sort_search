@@ -13,3 +13,59 @@
 4. Lenovo IdeaPad Pro 5 Gen 10 AMD (83JN000XUS)
    - Lenovo: $1,099.99 | Free standard delivery listed; pickup not listed
      https://www.lenovo.com/us/en/p/laptops/ideapad/ideapad-pro-series/-lenovo-ideapad-pro-5-gen-10-16-inch-amd/83jn000xus
+
+5. Dell 16S Intel (DS16260, ds16260_so_10)
+   - Dell: $999.99 | Free shipping listed; pickup not listed; checkout stock unverified
+     https://www.dell.com/en-us/shop/laptop-computers/spd/dell16sds16260/ds16260_so_10
+
+6. Dell 16S AMD (DS16265, ds16265_so_6)
+   - Dell: $1,049.99 | Free shipping listed; pickup not listed; checkout stock unverified
+     https://www.dell.com/en-us/shop/laptop-computers/spd/dell16sds16265/ds16265_so_6
+
+7. HP OmniBook 5 16 (16-bm0715nr)
+   - HP: $899.99 advertised | Delivery; checkout stock unverified
+     https://www.hp.com/us-en/shop/pdp/hp-omnibook-5-laptop-next-gen-ai-16-bm0715nr
+   - Best Buy: $899.99 | Add to cart listed; pickup and shipping depend on location
+     https://www.bestbuy.com/product/hp-omnibook-5-laptop-computer-16-2k-intel-core-ultra-7-16-gb-memory512-gb-ssd-glacier-silver-aluminum/J3PPH5HQ8F
+   - Newegg (Official HP Store): Price and stock not displayed
+     https://www.newegg.com/hp-16-0-intel-graphics-glacier-silver-aluminum/p/2NR-000A-01TM1?item=9SIAR0TKXY2713
+
+8. Acer Swift Edge 16 AI (SFE16-I51-77A2)
+   - B&H: $1,049.99 | In stock; free delivery; NYC pickup only where offered
+     https://www.bhphotovideo.com/c/product/1990261-REG/acer_sfe16_i51_77a2_16_swift_edge_16.html
+
+9. Lenovo ThinkPad T16 Gen 4 AMD (21QN005XUS)
+   - Best Buy: $1,199.99 | Pickup and shipping options listed; local stock unverified
+     https://www.bestbuy.com/product/lenovo-t16-amd-g4-2-00-ghz-w11p64-16-0gb-512gb-pcie-16-thinkpad-t16-amd-g4-amd-ryzen-ai-7-pro-350-2-00ghz-16mb-black/JJGH3PPY4W
+   - CDW: $1,483.99 advertised (sign-in price may vary) | Add to cart listed; pickup not listed
+     https://www.cdw.com/product/lenovo-thinkpad-t16-gen-4-amd-ryzen-7-pro-350-16gb-512gb-wuxga/8436800
+
+10. Lenovo ThinkPad E16 Gen 3 Intel (21SSS2LW00)
+    - B&H: $1,349.00 | In stock; free delivery; NYC pickup only where offered
+      https://www.bhphotovideo.com/c/product/1932814-REG/lenovo_21sss2lw00_16_thinkpad_e16_gen.html
+
+11. ASUS ExpertBook B5 16 (B5605CCA-XS74)
+    - CDW: $1,357.99 advertised (sign-in price may vary) | Add to cart listed; pickup not listed
+      https://www.cdw.com/product/asus-expertbook-pro-15-laptop-15.6-intel-core-i7-16-gb-ram-512/8443434
+
+12. ASUS Zenbook S16 (UM5606GA-ZB/S16_90)
+    - Best Buy: $1,799.99 | Pickup and shipping options listed; local stock unverified
+      https://www.bestbuy.com/product/xyz/6671012
+
+13. Samsung Galaxy Book6 Pro 16 (NP960XJG-KA2US)
+    - Samsung: $2,199.99 | Delivery and pickup stock unverified
+      https://www.samsung.com/us/computers/galaxy-book/galaxy-book6-series/buy/galaxy-book6-pro-16-intel-core-ultra-7-1tb-gray-sku-np960xjg-ka2us/
+    - Best Buy: $2,199.99 | Pickup and shipping options listed; local stock unverified
+      https://www.bestbuy.com/product/samsung-galaxy-book6-pro-copilot-pc-16-3k-amoled-touch-screen-laptop/JJGRF3H755
+
+14. LG gram Pro 16 (16Z90TR-E.ADB6U1)
+    - Costco: Price not displayed | Online listing; stock and delivery unconfirmed; pickup not verified
+      https://www.costco.com/p/-/lg-gram-pro-16-thin-and-lightweight-laptop-windows-11-home-nvidia-rtx5050-intel-evo-edition-intel-core-ultra-7-32gb-ram-1tb-ssd-black/4000399413
+
+15. HP OmniBook 7 16 (16-ay0075cl)
+    - Costco: Price not displayed | Online-only listing; stock and delivery unconfirmed
+      https://www.costco.com/p/-/hp-omnibook-7-16-touchscreen-laptop-intel-evo-platform-powered-by-intel-core-ultra-7-255h-2k-oled-120hz-32gb-memory-1tb-ssd-windows-11-home/4000360799
+
+16. MSI Crosshair 16 Max HX (E2WFK-027US)
+    - Costco: $1,999.99 advertised | Delivery and warehouse pickup stock unverified
+      https://www.costco.com/MSI-Crosshair-16-Max-16%22-Gaming-Laptop-%E2%80%94-Intel-Core-Ultra-7-251HX-%E2%80%94-NVIDIA-RTX-5060-%E2%80%94-2560x1600-OLED-Display-%E2%80%94-32GB-DDR5-RAM-%E2%80%94-1TB-SSD-%E2%80%94-Windows-11..product.4201008045.html
