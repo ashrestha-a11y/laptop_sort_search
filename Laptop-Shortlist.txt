@@ -1,10 +1,14 @@
 1. Lenovo ThinkBook 16 Gen 8 Intel (21SKA00WUS)
    - Lenovo: $899 | Free standard delivery listed; pickup not listed
      https://www.lenovo.com/us/en/p/laptops/thinkbook/thinkbook-series/lenovo-thinkbook-16-gen-8-16-inch-intel/21ska00wus
+   - Newegg Business (sold by Lenovo): $969.99 | Free shipping; pickup not listed
+     https://www.neweggbusiness.com/lenovo-16-gb-memory-512-gb-ssd/p/9B-1TS-000E-1F208
 
 2. Lenovo ThinkPad L16 Gen 2 AMD (21SDS3SP00)
    - Lenovo: $919 | Free standard delivery listed; pickup not listed
      https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadl/lenovo-thinkpad-l16-gen-2-16-inch-amd/21sds3sp00
+   - Newegg (sold and shipped by Lenovo): $919 | Add to cart listed; shipping; pickup not listed
+     https://www.newegg.com/lenovo-16-gb-memory-512-gb-ssd/p/1TS-000E-1F411
 
 3. Lenovo ThinkPad T14 Gen 6 AMD (21QJ00HAUS)
    - Lenovo: $1,069 | Free standard delivery listed; pickup not listed
